@@ -1,0 +1,29 @@
+{'name': 'Forest', 'collector_number': '274', 'set_name': 'Core Set 2021'}
+{'name': 'Keen-Eyed Curator', 'collector_number': '181', 'set_name': 'Bloomburrow'}
+{'name': 'Stickytongue Sentinel', 'collector_number': '193', 'set_name': 'Bloomburrow'}
+{'name': 'Bushy Bodyguard', 'collector_number': '166', 'set_name': 'Bloomburrow'}
+{'name': 'Cache Grab', 'collector_number': '167', 'set_name': 'Bloomburrow'}
+{'name': 'Cache Grab', 'collector_number': '167', 'set_name': 'Bloomburrow'}
+{'name': 'Polliwallop', 'collector_number': '189', 'set_name': 'Bloomburrow'}
+{'name': 'Longstalk Brawl', 'collector_number': '182', 'set_name': 'Bloomburrow'}
+{'name': 'Heaped Harvest', 'collector_number': '175', 'set_name': 'Bloomburrow'}
+{'name': 'High Stride', 'collector_number': '176', 'set_name': 'Bloomburrow'}
+{'name': 'Roughshod Duo', 'collector_number': '150', 'set_name': 'Bloomburrow'}
+{'name': 'Thrashing Brontodon', 'collector_number': '209', 'set_name': 'Core Set 2021'}
+{'name': 'Steampath Charger', 'collector_number': '153', 'set_name': 'Bloomburrow'}
+{'name': 'Reptilian Recruiter', 'collector_number': '149', 'set_name': 'Bloomburrow'}
+{'name': 'Kindlespark Duo', 'collector_number': '142', 'set_name': 'Bloomburrow'}
+{'name': 'Whiskerquill Scribe', 'collector_number': '161', 'set_name': 'Bloomburrow'}
+{'name': 'Swamp', 'collector_number': '271', 'set_name': 'Bloomburrow'}
+{'name': 'Raccoon Rallier', 'collector_number': '148', 'set_name': 'Bloomburrow'}
+{'name': 'Roughshod Duo', 'collector_number': '150', 'set_name': 'Bloomburrow'}
+{'name': 'Teapot Slinger', 'collector_number': '157', 'set_name': 'Bloomburrow'}
+CardNotFound or CardScannerImage not correctly prepared 
+{'name': 'Festival of Embers', 'collector_number': '134', 'set_name': 'Bloomburrow'}
+{'name': 'Forest', 'collector_number': '272', 'set_name': 'Core Set 2021'}
+{'name': 'New Horizons', 'collector_number': '414', 'set_name': 'Jumpstart'}
+{'name': 'Forest', 'collector_number': '273', 'set_name': 'Core Set 2021'}
+{'name': 'Ornery Dilophosaur', 'collector_number': '194', 'set_name': 'Core Set 2021'}
+{'name': 'Shock', 'collector_number': '144', 'set_name': 'Murders at Karlov Manor'}
+CardNotFound or CardScannerImage not correctly prepared 
+{'name': 'Enraged Huorn', 'collector_number': '162', 'set_name': 'The Lord of the Rings: Tales of Middle-earth'}
